@@ -1,0 +1,12 @@
+import React from 'react';
+
+function Productos() {
+
+    return (
+        <div>
+            <h2>Productos</h2>
+        </div>
+    );
+}
+
+export default Productos;
