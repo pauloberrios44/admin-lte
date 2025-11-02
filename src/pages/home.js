@@ -1,6 +1,7 @@
 import React from 'react';
 import NavBar from './components/navbar';
 import ListaProductos from './components/product_list';
+import ListaProductosV2 from './components/product_list_2';
 
 function HomePrincipal() {
 
@@ -8,7 +9,7 @@ function HomePrincipal() {
         <div>
             <NavBar/>
             <div className='container'>
-                <ListaProductos/>
+                <ListaProductosV2/>
             </div>
         </div>
     );

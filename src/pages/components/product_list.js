@@ -14,8 +14,6 @@ function ListaProductos() {
         }, []
     );
 
-    console.log(productos);
-
     return (
         <div className="row mt-3">
             <div className="col-lg-12">
@@ -23,7 +21,7 @@ function ListaProductos() {
                 <Table striped bordered hover className="mt-3">
                     <thead>
                         <tr>
-                            <th>#</th>
+                            <th className="text-center">#</th>
                             <th>Nombre</th>
                             <th>Precio</th>
                             <th>Categoria</th>
@@ -31,14 +29,17 @@ function ListaProductos() {
                     </thead>
                     <tbody>
                         {
-                            productos.map(producto => (
-                                <tr>
-                                    <td key={producto.id}>{producto.id}</td>
+                            productos.map((producto, index) => {
+                                const miVariable = 1000;
+                                console.log(miVariable);
+
+                                return <tr>
+                                    <td className="text-center" key={producto.id}>{index + 1}</td>
                                     <td>{producto.nombre}</td>
                                     <td>{producto.precio}</td>
                                     <td className="badge badge-successbadge text-bg-success">{producto.categoria}</td>
-                                </tr>
-                            ))
+                                </tr>;
+                            })
                         }
                         
                         
